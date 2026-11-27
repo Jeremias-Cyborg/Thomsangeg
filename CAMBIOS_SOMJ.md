@@ -86,3 +86,7 @@ No se ha tocado nada del servidor (app.js, package.json, .env, rutas, formulario
 - La foto worker-7.jpg es de Constancio Maho Collins: tarjeta corregida a "Workshop Manager and Company Technical Representative" (ES: Jefe de Taller y representante técnico de la empresa). Jose Elembo Wilasi ya no aparece.
 - js/i18n.js: añadidas las traducciones de los dos cargos nuevos.
 - worker-2, worker-3 y worker-6.jpg quedan sin uso (no se han borrado).
+
+## Actualización 5 — foto del proyecto de motor diésel (27/11/2026)
+- projects.html: la tarjeta "Diesel Engine Overhaul / Revisión completa de motor diésel" usa ahora img/projects/engine-overhaul-v2.jpg (piezas desmontadas, sin personas). La foto anterior mostraba a un trabajador sin casco, contraria al mensaje de seguridad.
+- engine-overhaul.jpg queda sin uso (no se ha borrado). Nombre nuevo para evitar la caché de 30 días de las imágenes.
