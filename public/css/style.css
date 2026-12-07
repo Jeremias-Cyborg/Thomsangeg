@@ -688,3 +688,115 @@ body > * {
         padding-left: 0;
     }
 }
+
+
+/*** Project sheets: before / after + process (SOMJ Technology) ***/
+.project-img { cursor: pointer; }
+.project-ba {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(24, 35, 51, .85);
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+}
+.project-open {
+    align-self: flex-start;
+    margin-top: 16px;
+    border: 0;
+    background: transparent;
+    color: var(--secondary);
+    font-weight: 600;
+    padding: 0;
+}
+.project-open:hover { color: var(--dark); }
+.ps .modal-header { border-bottom: 4px solid var(--secondary); }
+.ps .modal-title { font-size: 1.35rem; }
+.ps-stage { background: #0B1220; }
+.ps-photo { display: block; width: 100%; max-height: 70vh; object-fit: contain; }
+.ps-hint { color: #CFD6E0; font-size: 13px; text-align: center; margin: 0; padding: 8px; }
+.ba {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    user-select: none;
+    touch-action: pan-y;
+}
+.ba img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ba-before { position: absolute; inset: 0; }
+.ba-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    margin-left: -1.5px;
+    background: #FFFFFF;
+    box-shadow: 0 0 8px rgba(0, 0, 0, .5);
+    pointer-events: none;
+}
+.ba-line::after {
+    content: "\2194";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 42px;
+    height: 42px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: var(--secondary);
+    color: #FFFFFF;
+    font-size: 22px;
+    line-height: 42px;
+    text-align: center;
+}
+.ba-label {
+    position: absolute;
+    top: 12px;
+    background: rgba(24, 35, 51, .85);
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 10px;
+    pointer-events: none;
+}
+.ba-label-before { left: 12px; }
+.ba-label-after { right: 12px; background: var(--secondary); }
+.ba-range {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+}
+.ba:has(.ba-range:focus-visible) { outline: 3px solid #FFC107; outline-offset: -3px; }
+.ps-desc { margin-bottom: 20px; }
+.ps-thumbs-title { text-transform: uppercase; font-size: 13px; margin-bottom: 10px; }
+.ps-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.ps-thumb {
+    position: relative;
+    padding: 0;
+    border: 3px solid transparent;
+    background: none;
+    aspect-ratio: 1;
+    overflow: hidden;
+}
+.ps-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.ps-thumb.active { border-color: var(--secondary); }
+.ps-thumb-tag {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(213, 26, 5, .9);
+    color: #FFFFFF;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+@media (prefers-reduced-motion: reduce) {
+    .project-card, .project-img img { transition: none; }
+}

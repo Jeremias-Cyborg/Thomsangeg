@@ -90,3 +90,12 @@ No se ha tocado nada del servidor (app.js, package.json, .env, rutas, formulario
 ## Actualización 5 — foto del proyecto de motor diésel (27/11/2026)
 - projects.html: la tarjeta "Diesel Engine Overhaul / Revisión completa de motor diésel" usa ahora img/projects/engine-overhaul-v2.jpg (piezas desmontadas, sin personas). La foto anterior mostraba a un trabajador sin casco, contraria al mensaje de seguridad.
 - engine-overhaul.jpg queda sin uso (no se ha borrado). Nombre nuevo para evitar la caché de 30 días de las imágenes.
+
+## Actualización 6 — fichas de proyectos con antes / después (03/12/2026)
+- Fotos del cliente (carpeta PERFIL) optimizadas en img/projects/<proyecto>/: before.jpg, after.jpg, step-N.jpg y card.jpg (600x400).
+- Nueva ventana de ficha (js/projects-gallery.js): comparador antes / después con deslizador, galería del proceso, datos del proyecto y botón "Solicitar presupuesto". Funciona en móvil y en ES / EN.
+- 10 proyectos nuevos: CCU Repairs & Repainting, Crawler Crane Frames Sandblasting, Electric Motor Rewinding, Underwater Sea Chest Cleaning, Building Facade Cleaning (Rope Access), Office Fumigation, Aluminium Pipe Welding on Board, Electromechanical Support on Vessels, Blind Flange Fabrication, Warehouse Roof Repair.
+- Helipuerto y orugas de grúa: añadido su antes / después. Botón "View Before & After" en el proyecto destacado.
+- Nuevo filtro "Facility Services". Textos en español añadidos a js/i18n.js.
+- Pendiente de confirmar con el cliente: fechas (tomadas de las fotos), lugar de la limpieza submarina, si el helipuerto fue construcción o rehabilitación (las fotos muestran limpieza y repintado), y permiso para mostrar la foto de fumigación con el logotipo de la OMS (no se ha publicado).
+- No publicadas: fotos del personal (PERFIL/*.JPG sueltas), "transporte" y "equipment and operator" (matrículas visibles; mejor para una futura sección de flota y equipos).
