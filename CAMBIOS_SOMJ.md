@@ -99,3 +99,8 @@ No se ha tocado nada del servidor (app.js, package.json, .env, rutas, formulario
 - Nuevo filtro "Facility Services". Textos en español añadidos a js/i18n.js.
 - Pendiente de confirmar con el cliente: fechas (tomadas de las fotos), lugar de la limpieza submarina, si el helipuerto fue construcción o rehabilitación (las fotos muestran limpieza y repintado), y permiso para mostrar la foto de fumigación con el logotipo de la OMS (no se ha publicado).
 - No publicadas: fotos del personal (PERFIL/*.JPG sueltas), "transporte" y "equipment and operator" (matrículas visibles; mejor para una futura sección de flota y equipos).
+
+## Corrección 07/12/2026 — caché de estilos
+- Tras publicar las fichas, la ventana del proyecto se veía sin formato (fotos a tamaño real y barra horizontal): los navegadores seguían usando el style.css antiguo guardado en caché (7 días), porque las páginas lo pedían como ?v=20261110.
+- Versión de css/style.css, js/i18n.js y js/main.js cambiada a ?v=20261207 en las 10 páginas.
+- Regla: cada vez que se cambie un CSS o JS, subir el número ?v= en todas las páginas que lo cargan.
