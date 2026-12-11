@@ -104,3 +104,24 @@ No se ha tocado nada del servidor (app.js, package.json, .env, rutas, formulario
 - Tras publicar las fichas, la ventana del proyecto se veía sin formato (fotos a tamaño real y barra horizontal): los navegadores seguían usando el style.css antiguo guardado en caché (7 días), porque las páginas lo pedían como ?v=20261110.
 - Versión de css/style.css, js/i18n.js y js/main.js cambiada a ?v=20261207 en las 10 páginas.
 - Regla: cada vez que se cambie un CSS o JS, subir el número ?v= en todas las páginas que lo cargan.
+
+## Actualización 7 — nuevo proyecto destacado: limpieza de tanques (09/12/2026)
+Petición del cliente: el proyecto principal pasa a ser la limpieza de tanques. Su equipo de comunicación confirma que no hay fotos de antes/después.
+- **Nuevo proyecto `tank-cleaning`** («Bulk Tank Cleaning on a Supply Vessel», agosto de 2024):
+  - galería de 5 fotos en `img/projects/tank-cleaning/` (card.jpg, featured.jpg, step-1 a step-5);
+  - tarjeta en la cuadrícula, filtro «Offshore Support»;
+  - textos en español en `i18n.js`.
+- **Proyecto destacado:**
+  - `projects.html`: limpieza de tanques. Crawler Crane Frames queda en la cuadrícula;
+  - `index.html`: el bloque «Featured Project» de la portada seguía mostrando el helipuerto (error). Ahora muestra la limpieza de tanques y enlaza a Proyectos.
+- **Crawler Crane Frames:** nueva foto «antes» (`before.jpg`), la del chorreado que indicó el cliente.
+  - Las fotos antes/después llevan ahora `?v=` desde `projects-gallery.js` (propiedad `v` de cada proyecto), para saltar la caché de imágenes de 30 días.
+- **Versiones:** `i18n.js?v=20261209` en las 10 páginas y `projects-gallery.js?v=20261209`.
+- **Por confirmar con el cliente:** lugar exacto y descripción del trabajo del tanque. Los textos actuales son provisionales, deducidos de las fotos.
+
+## Actualización 8 — año de fundación 2023 (11/12/2026)
+Petición del cliente: la empresa opera desde 2023, no desde 2022.
+- Insignia «Since 2022» → «Since 2023»: `index.html` (2 bloques), `about.html` y `feature.html`.
+- «Operating since 2022» → «Operating since 2023» en `feature.html`, con su traducción en `i18n.js` («Operando desde 2023»).
+- Datos para Google: `foundingDate` = 2023 en `index.html`.
+- `i18n.js?v=20261211` en las 10 páginas.

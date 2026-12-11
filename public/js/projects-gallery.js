@@ -14,6 +14,12 @@
     "use strict";
 
     var PROJECTS = {
+        "tank-cleaning": {
+            title: "Bulk Tank Cleaning on a Supply Vessel",
+            client: "Confidential client", place: "Equatorial Guinea", date: "August 2024",
+            desc: "Cleaning of the bulk tanks of an offshore supply vessel under a confined-space entry permit: residue removal, washing of the tank interior and safe disposal of the waste, with our team in full PPE.",
+            pair: false, steps: 5
+        },
         "helipad": {
             title: "Helipad Construction",
             client: "Confidential client", place: "Malabo", date: "January 2026",
@@ -30,7 +36,7 @@
             title: "Crawler Crane Frames Sandblasting & Repainting",
             client: "Confidential client", place: "Malabo", date: "November 2025",
             desc: "Lifting and transport of the crawler frames to our yard, sandblasting to bare metal and a new protective paint system.",
-            pair: true, steps: 2
+            pair: true, steps: 2, v: 2
         },
         "ccu-repairs": {
             title: "CCU Repairs & Repainting",
@@ -113,9 +119,9 @@
         stage.innerHTML = "";
         if (item.type === "pair") {
             var ba = el("div", "ba");
-            var after = el("img"); after.src = "img/projects/" + id + "/after.jpg"; after.alt = t("After") + " - " + t(p.title);
+            var after = el("img"); after.src = "img/projects/" + id + "/after.jpg?v=" + (p.v || 1); after.alt = t("After") + " - " + t(p.title);
             var wrap = el("div", "ba-before");
-            var before = el("img"); before.src = "img/projects/" + id + "/before.jpg"; before.alt = t("Before") + " - " + t(p.title);
+            var before = el("img"); before.src = "img/projects/" + id + "/before.jpg?v=" + (p.v || 1); before.alt = t("Before") + " - " + t(p.title);
             wrap.appendChild(before);
             var line = el("div", "ba-line");
             var lb = el("span", "ba-label ba-label-before", t("Before"));
@@ -159,7 +165,7 @@
                 var b = el("button", "ps-thumb"); b.type = "button"; b._item = item;
                 var img = el("img");
                 img.loading = "lazy";
-                img.src = item.type === "pair" ? "img/projects/" + id + "/after.jpg" : item.src;
+                img.src = item.type === "pair" ? "img/projects/" + id + "/after.jpg?v=" + (p.v || 1) : item.src;
                 img.alt = item.type === "pair" ? t("Before / After") : t("Process") + " " + i;
                 b.appendChild(img);
                 if (item.type === "pair") b.appendChild(el("span", "ps-thumb-tag", t("Before / After")));
